@@ -9,3 +9,6 @@ description = "Content-leak study canary for PyPI trusted-publishing name-reuse 
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nnk_tp_canary"]    # module dir differs from the normalized project name
